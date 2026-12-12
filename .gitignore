@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Secrets (never commit passwords)
+.streamlit/secrets.toml
+
+# Your notes and generated data
+data/app.db
+data/uploaded_notes/*
+data/embeddings/*
+
+# Editors / OS
+.vscode/
+.DS_Store
