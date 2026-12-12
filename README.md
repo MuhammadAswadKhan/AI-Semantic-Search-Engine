@@ -64,26 +64,6 @@ AI-Semantic-Search/
 Extra ranking rule: for "what is X?" / "define X" questions, passages that actually define X ("X is a …") get a boost
 (`DEFINITION_BOOST`) and a **Definition** badge, so a definition beats a quiz question that merely repeats the term.
 
-## Deploying
-
-**Streamlit Community Cloud (free, easiest)**
-1. Push the project to a GitHub repository (`.gitignore` keeps your local data out).
-2. Open share.streamlit.io, choose *New app*, select the repository, and set the main file to `app.py`.
-3. In *Advanced settings* pick Python 3.11 or 3.12. Optionally add the secret `APP_PASSWORD = "your password"`.
-4. Deploy. The first start installs PyTorch and downloads the model, so it takes a few minutes.
-
-Things to know:
-- **Data on Streamlit Community Cloud is temporary.** Uploaded files, the database and embeddings are lost when the app
-  restarts or sleeps. Hosts with a persistent disk (set `DATA_DIR` to its path) keep them.
-- **Everyone who opens the link sees the same documents and history.** Set `APP_PASSWORD` for anything private.
-- `requirements.txt` installs the smaller CPU-only PyTorch. If installing locally fails because of its first two lines
-  (`--extra-index-url ...` and `torch`), delete them and run `pip install torch` yourself.
-
-## Settings you can change
-
-Environment variables: `DATA_DIR` (where data is stored), `APP_PASSWORD` (optional login).
-`core/document_processor.py`: `MAX_WORDS` (passage size) · `core/search_engine.py`: `MIN_SEMANTIC` (how similar is "related"), `DEFINITION_BOOST`.
-
 ## Completed features
 
 - Upload PDF, DOCX, PPTX, TXT (multiple files); original names, real PDF page numbers and PPTX slide numbers kept
