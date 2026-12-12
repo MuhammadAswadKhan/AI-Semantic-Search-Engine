@@ -112,8 +112,8 @@ header[data-testid="stHeader"] button{pointer-events:auto}
 .side-empty{color:var(--muted);font-size:13px;margin-bottom:6px}
 [data-testid="stSidebar"] .stButton button{height:auto;min-height:0;padding:9px 12px;font-size:13px}
 [data-testid="stSidebar"] .stButton button p{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
-.st-key-side_history .stButton button{justify-content:flex-start;text-align:left;margin-bottom:6px;border:1px solid var(--line);background:var(--card);font-weight:600}
-.st-key-side_history .stButton button:hover{border-color:var(--teal);background:#0f2a33;transform:none}
+.st-key-side_history button{justify-content:flex-start;text-align:left;margin-bottom:6px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.st-key-side_history button:hover{border-color:var(--teal);background:#0f2a33;transform:none}
 .st-key-side_more_history button,.st-key-side_more_docs button{width:auto;padding:4px 2px!important;background:transparent!important;color:var(--teal)!important;font-weight:700;border:0}
 .st-key-side_more_history button:hover,.st-key-side_more_docs button:hover{background:transparent!important;text-decoration:underline;transform:none}
 .side-doc{margin-bottom:6px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
